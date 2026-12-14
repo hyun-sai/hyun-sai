@@ -18,7 +18,6 @@ GPU 그래픽스 · AI 서비스 · 하드웨어 · 백엔드
 
 <br><br>
 
-[![Email](https://img.shields.io/badge/202210985@sangmyung.kr-6D28D9?style=flat-square&logo=gmail&logoColor=white)](mailto:202210985@sangmyung.kr)
 
 </div>
 
@@ -39,8 +38,8 @@ GPU 그래픽스 · AI 서비스 · 하드웨어 · 백엔드
 <br><br>
 <sub>FastAPI · PostGIS · 약제 데이터 11,374건</sub>
 <br><br>
-<a href="https://github.com/hyun-sai/FarmGuardian_BE"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
-<a href="https://www.kado.net/news/articleView.html?idxno=2086903"><img src="https://img.shields.io/badge/📰_%EA%B0%95%EC%9B%90%EB%8F%84%EB%AF%BC%EC%9D%BC%EB%B3%B4-555555?style=flat-square"></a>
+<a href="https://github.com/hyun-sai/FarmGuardian_BE"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a><br><br>
+<a href="https://www.kado.net/news/articleView.html?idxno=2086903"><b>📰 강원도민일보 기사 →</b></a>
 <br><br>
 </td>
 <td align="center" width="33%" valign="top">
@@ -55,12 +54,13 @@ GPU 그래픽스 · AI 서비스 · 하드웨어 · 백엔드
 <sub>SER · 음성 바이오마커 · GPT-4o</sub>
 <br><br>
 <a href="https://stately-pika-5fe740.netlify.app"><img src="https://img.shields.io/badge/Live-2ECC71?style=flat-square"></a>
-<a href="https://github.com/hyun-sai/Moong-Care1"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a><br><a href="https://www.mt.co.kr/industry/2026/06/09/2026060917111116196"><img src="https://img.shields.io/badge/📰_%EB%A8%B8%EB%8B%88%ED%88%AC%EB%8D%B0%EC%9D%B4-555555?style=flat-square"></a>
-<a href="https://webzine.dankook.ac.kr/news/articleView.html?idxno=1131"><img src="https://img.shields.io/badge/📰_%EB%8B%A8%EA%B5%AD%EB%8C%80_%EC%9B%B9%EC%A7%84-555555?style=flat-square"></a>
+<a href="https://github.com/hyun-sai/Moong-Care1"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a><br><br>
+<a href="https://www.mt.co.kr/industry/2026/06/09/2026060917111116196"><b>📰 머니투데이 기사 →</b></a><br>
+<a href="https://webzine.dankook.ac.kr/news/articleView.html?idxno=1131"><b>📰 단국대 웹진 기사 →</b></a>
 <br><br>
 </td>
 <td align="center" width="33%" valign="top">
-<a href="https://github.com/hyun-sai/moong-care"><img src="images/moongi.jpg" width="100%" /></a>
+<a href="https://github.com/hyun-sai/moong-care"><img src="images/moongi-mongolia.jpg" width="100%" /></a>
 <br><br>
 <img src="https://img.shields.io/badge/🌏_KOICA-몽골_전시-7F77DD?style=for-the-badge">
 <br><br>
@@ -70,8 +70,9 @@ GPU 그래픽스 · AI 서비스 · 하드웨어 · 백엔드
 <br><br>
 <sub>Raspberry Pi 5 · SER · LLM · NeoPixel</sub>
 <br><br>
-<a href="https://github.com/hyun-sai/moong-care"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a><br><a href="https://www.pressian.com/pages/articles/2026091709371602690"><img src="https://img.shields.io/badge/📰_%ED%94%84%EB%A0%88%EC%8B%9C%EC%95%88-555555?style=flat-square"></a>
-<a href="https://www.chungnamilbo.co.kr/news/articleView.html?idxno=910341"><img src="https://img.shields.io/badge/📰_%EC%B6%A9%EB%82%A8%EC%9D%BC%EB%B3%B4-555555?style=flat-square"></a>
+<a href="https://github.com/hyun-sai/moong-care"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a><br><br>
+<a href="https://www.pressian.com/pages/articles/2026091709371602690"><b>📰 프레시안 기사 →</b></a><br>
+<a href="https://www.chungnamilbo.co.kr/news/articleView.html?idxno=910341"><b>📰 충남일보 기사 →</b></a>
 <br><br>
 </td>
 </tr>
@@ -137,6 +138,12 @@ GPU 그래픽스 · AI 서비스 · 하드웨어 · 백엔드
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 
 </div>
+
+<br>
+
+## 📫 Contact
+
+<a href="mailto:202210985@sangmyung.kr"><img src="https://img.shields.io/badge/Email-202210985@sangmyung.kr-6D28D9?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
 <br>
 
