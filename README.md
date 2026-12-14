@@ -60,7 +60,7 @@ GPU 그래픽스 · AI 서비스 · 하드웨어 · 백엔드
 <br><br>
 </td>
 <td align="center" width="33%" valign="top">
-<a href="https://github.com/hyun-sai/moong-care"><img src="images/moongi-booth.jpg" width="100%" /></a>
+<a href="https://github.com/hyun-sai/moong-care"><img src="moongi-booth.jpg" width="100%" /></a>
 <br><br>
 <img src="https://img.shields.io/badge/🌏_KOICA-몽골_전시-7F77DD?style=for-the-badge">
 <br><br>
