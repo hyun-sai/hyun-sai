@@ -7,7 +7,7 @@
 <br>
 
 <img src="https://img.shields.io/badge/🏆_수상-2회-F2B705?style=for-the-badge">
-<img src="https://img.shields.io/badge/📰_언론_보도-5건-E4405F?style=for-the-badge">
+<img src="https://img.shields.io/badge/📰_언론_보도-6건-E4405F?style=for-the-badge">
 <img src="https://img.shields.io/badge/🌏_해외_전시-몽골-1E5AA8?style=for-the-badge">
 
 <br><br>
@@ -39,7 +39,8 @@ GPU 그래픽스 · AI 서비스 · 하드웨어 · 백엔드
 <sub>FastAPI · PostGIS · 약제 데이터 11,374건</sub>
 <br><br>
 <a href="https://github.com/hyun-sai/FarmGuardian_BE"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a><br><br>
-<a href="https://www.kado.net/news/articleView.html?idxno=2086903"><b>📰 강원도민일보 기사 →</b></a>
+<a href="https://www.kado.net/news/articleView.html?idxno=2086903"><b>📰 강원도민일보 기사 →</b></a><br>
+<a href="https://www.kangwon.ac.kr/ko/bbs/439/detail.do?pstSn=3294"><b>📰 강원대학교 소식 →</b></a>
 <br><br>
 </td>
 <td align="center" width="33%" valign="top">
